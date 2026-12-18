@@ -1,5 +1,5 @@
 """Main script."""
-# ruff:file-ignore[docstring-missing-exception]
+# ruff:file-ignore[undocumented-raised-exception]
 from __future__ import annotations
 
 import dataclasses

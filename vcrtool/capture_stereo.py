@@ -1,5 +1,5 @@
 """Tool to control a VCR and capture video, audio, and VBI data."""
-# ruff:file-ignore[docstring-missing-exception]
+# ruff:file-ignore[undocumented-raised-exception]
 from __future__ import annotations
 
 from collections.abc import Callable
